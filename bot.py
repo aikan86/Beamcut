@@ -28,6 +28,10 @@ from PIL import Image
 import design
 
 ROOT = Path(__file__).resolve().parent
+# i secret incollati a mano spesso hanno spazi o "a capo" in fondo: li togliamo
+for _k in ("GEMINI_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "IG_ACCESS_TOKEN", "PUBLIC_BASE_URL"):
+    if _k in os.environ:
+        os.environ[_k] = os.environ[_k].strip()
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 STATE_FILE = ROOT / "state" / "state.json"
 MEDIA_DIR = ROOT / "media"
