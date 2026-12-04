@@ -1,0 +1,88 @@
+{
+  "brand": "BeamCut",
+  "instagram_handle": "@_beamcut_",
+  "site_url": "",
+  "max_size_cm": 40,
+  "materials": [
+    "betulla",
+    "noce",
+    "pioppo",
+    "mdf",
+    "pelle",
+    "ardesia (solo incisione)",
+    "acciaio (solo incisione)"
+  ],
+  "product_types": [
+    "portachiavi in legno inciso (con foro per l'anello)",
+    "ciondolo in legno inciso con foro per cordino",
+    "decorazione natalizia da appendere",
+    "sottobicchiere in ardesia inciso",
+    "sottobicchiere in legno inciso",
+    "segnalibro in pelle o legno inciso",
+    "targhetta o insegna da appendere",
+    "tagliere sagomato in legno con incisione (max 30 cm)",
+    "medaglione/gettone a tema D&D",
+    "targhetta per collare o portachiavi in acciaio inciso"
+  ],
+  "themes": [
+    "fantasy e D&D",
+    "cucina e chef",
+    "natura e foglie",
+    "animali stilizzati (lupo, volpe, gufo)",
+    "mandala e geometrie",
+    "musica",
+    "regali personalizzati con nome",
+    "stagionale (Natale, San Valentino, Festa della mamma...)"
+  ],
+  "ai_disclaimer": "Immagine di anteprima: il pezzo viene realizzato su ordinazione.",
+  "models": {
+    "text": "gemini-flash-latest",
+    "image": "gemini-3.1-flash-image-preview"
+  },
+  "logo": {
+    "width_ratio": 0.14,
+    "margin_ratio": 0.03
+  },
+  "hashtags": {
+    "always": [
+      "#beamcut",
+      "#incisionelaser",
+      "#tagliolaser",
+      "#artigianatoitaliano",
+      "#fattoamano"
+    ],
+    "pool": [
+      "#regalipersonalizzati",
+      "#idearegalo",
+      "#regalonatale",
+      "#natale",
+      "#legno",
+      "#legnoinciso",
+      "#ardesia",
+      "#pelle",
+      "#portachiavi",
+      "#portachiavipersonalizzato",
+      "#ciondolo",
+      "#sottobicchieri",
+      "#tagliere",
+      "#cucina",
+      "#homedecor",
+      "#arredocasa",
+      "#dnd",
+      "#dungeonsanddragons",
+      "#giochidiruolo",
+      "#gdr",
+      "#dadi",
+      "#fantasy",
+      "#natura",
+      "#mandala",
+      "#musica",
+      "#sanvalentino",
+      "#festadellamamma",
+      "#festadelpapa",
+      "#lasercut",
+      "#lasercutting",
+      "#handmadeitaly"
+    ]
+  }
+}
