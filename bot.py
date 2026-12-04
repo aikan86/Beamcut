@@ -340,6 +340,11 @@ def handle_update(st, u, chat):
         if not d or d["status"] != "pending":
             tg("sendMessage", chat_id=chat, text="Questa bozza è già stata gestita.")
             return
+        if action == "pub" and not os.environ.get("IG_ACCESS_TOKEN"):
+            tg("sendMessage", chat_id=chat, reply_to_message_id=d["message_id"],
+               text="📵 Instagram non è ancora collegato, quindi non posso pubblicare. La bozza resta qui: "
+                    "appena il collegamento è pronto premi di nuovo ✅ Pubblica.")
+            return
         if action == "pub" and not d.get("price"):
             tg("sendMessage", chat_id=chat, reply_to_message_id=d["message_id"],
                text="Manca il prezzo: rispondi a questa foto con il prezzo, poi premi di nuovo ✅ Pubblica.")
