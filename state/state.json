@@ -1,9 +1,35 @@
 {
   "tg_offset": 459433483,
-  "drafts": {},
+  "drafts": {
+    "99bd828d": {
+      "idea": "Sottobicchiere in ardesia natalizio personalizzato",
+      "design": {
+        "shape": "circle",
+        "width_mm": 100.0,
+        "height_mm": 100.0,
+        "corner_mm": 0.0,
+        "hole_mm": 0.0,
+        "material": "ardesia",
+        "thickness_mm": 5.0,
+        "engrave_text": "Natale di Matteo",
+        "motif": "Intricate geometric snowflake with delicate stylized pine needle sprigs framing the circular border, crisp white laser engraving contrast",
+        "cut": false,
+        "title": "Sottobicchiere in ardesia natalizio personalizzato"
+      },
+      "scene": "Rustic dark wooden table, soft warm holiday lighting, a steaming ceramic mug nearby, scattered fresh pine cones and cinnamon sticks, shallow depth of field with creamy bokeh.",
+      "caption": "L'inverno è arrivato e con lui la voglia di cioccolata calda e serate festive. ☕✨ Abbiamo realizzato questo sottobicchiere in ardesia naturale inciso a laser, perfetto per scaldare la tavola delle feste o come piccolo pensiero unico. Vuoi personalizzarlo con il nome di una persona speciale? Scrivimi in DM 📩\n\n#beamcut #incisionelaser #tagliolaser #artigianatoitaliano #fattoamano #ardesia #sottobicchieri #natale #regalonatale #regalipersonalizzati #homedecor\n\nImmagine di anteprima: il pezzo viene realizzato su ordinazione.",
+      "image": "media/99bd828d-1796396704.jpg",
+      "svg": "media/99bd828d-1796396704.svg",
+      "art": "media/99bd828d-1796396704-incisione.png",
+      "status": "pending",
+      "created": "2026-12-04T15:05:04.167747",
+      "message_id": 7
+    }
+  },
   "history": [
     "Gettone Ispirazione Bardica in legno inciso",
     "Targhetta ad arco personalizzata in betulla",
-    "Medaglietta in acciaio incisa con ramo botanico"
+    "Medaglietta in acciaio incisa con ramo botanico",
+    "Sottobicchiere in ardesia natalizio personalizzato"
   ]
 }
