@@ -305,6 +305,7 @@ def cmd_poll():
     chat = str(os.environ.get("TELEGRAM_CHAT_ID") or "")
     updates = tg("getUpdates", offset=st["tg_offset"], timeout=0)
     if not chat:  # primo avvio: risponde a chi scrive al bot con il suo chat id
+        print(f"Bot: @{tg('getMe')['username']} - messaggi in arrivo: {len(updates)}")
         for u in updates:
             st["tg_offset"] = u["update_id"] + 1
             m = u.get("message")
