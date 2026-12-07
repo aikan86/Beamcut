@@ -24,12 +24,37 @@
       "status": "pending",
       "created": "2026-12-04T15:05:04.167747",
       "message_id": 7
+    },
+    "fa0b253a": {
+      "idea": "Tagliere ad arco personalizzato in noce",
+      "design": {
+        "shape": "arch",
+        "width_mm": 190.0,
+        "height_mm": 290.0,
+        "corner_mm": 0.0,
+        "hole_mm": 6.0,
+        "material": "noce",
+        "thickness_mm": 6.0,
+        "engrave_text": "Chef Matteo",
+        "motif": "Minimalist outline illustration of a crossed chef knife and a sprig of fresh rosemary, clean geometric lines",
+        "cut": true,
+        "title": "Tagliere ad arco personalizzato in noce"
+      },
+      "scene": "A rustic solid wood surface bathed in soft morning window light. In the background, blurred sprigs of fresh rosemary and a subtle linen kitchen cloth. Shallow depth of field focusing sharply on the engraved walnut wood grain.",
+      "caption": "Il regalo perfetto per chi mette sempre il cuore ai fornelli ✨\nAbbiamo realizzato questo tagliere sagomato in noce massiccio con incisione laser di precisione, pensato per durare e accompagnare ogni ricetta speciale.\nPuoi personalizzarlo con il nome che preferisci per un pensiero unico sotto l'albero.\nScrivimi in DM 📩\n\n#beamcut #incisionelaser #tagliolaser #artigianatoitaliano #fattoamano #tagliere #cucina #regalipersonalizzati #idearegalo #regalonatale #legnoinciso\n\nImmagine di anteprima: il pezzo viene realizzato su ordinazione.",
+      "image": "media/fa0b253a-1796679793.jpg",
+      "svg": "media/fa0b253a-1796679793.svg",
+      "art": "media/fa0b253a-1796679793-incisione.png",
+      "status": "pending",
+      "created": "2026-12-07T21:43:13.299240",
+      "message_id": 14
     }
   },
   "history": [
     "Gettone Ispirazione Bardica in legno inciso",
     "Targhetta ad arco personalizzata in betulla",
     "Medaglietta in acciaio incisa con ramo botanico",
-    "Sottobicchiere in ardesia natalizio personalizzato"
+    "Sottobicchiere in ardesia natalizio personalizzato",
+    "Tagliere ad arco personalizzato in noce"
   ]
 }
