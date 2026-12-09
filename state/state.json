@@ -48,6 +48,30 @@
       "status": "pending",
       "created": "2026-12-07T21:43:13.299240",
       "message_id": 14
+    },
+    "0481ecd0": {
+      "idea": "Ciondolo esagonale in noce personalizzato",
+      "design": {
+        "shape": "hexagon",
+        "width_mm": 38.0,
+        "height_mm": 32.9,
+        "corner_mm": 2.0,
+        "hole_mm": 3.0,
+        "material": "noce",
+        "thickness_mm": 4.0,
+        "engrave_text": "Davide",
+        "motif": "Minimalist geometric mountain peaks with a small crescent moon above them, clean sharp vector line art",
+        "cut": true,
+        "title": "Ciondolo esagonale in noce personalizzato"
+      },
+      "scene": "Close-up shot of the walnut pendant resting on a dark wool sweater draped over a rustic wooden table, soft natural daylight from a side window, with a leather cord threaded through the hole and a few dried pine needles beside it, shallow depth of field with creamy bokeh background",
+      "caption": "Un piccolo dettaglio pensato per chi ama portare con sé il profumo del legno e della natura. 🌲\nQuesto ciondolo in noce massello inciso al laser è perfetto da infilare su un cordino in cuoio, ideale come pensierino unico per Natale.\nPossiamo inciderlo con il nome o la parola speciale che preferisci.\nScrivimi in DM 📩\n\n#beamcut #incisionelaser #tagliolaser #artigianatoitaliano #fattoamano #ciondolo #legnoinciso #regalipersonalizzati #regalonatale #natura #handmadeitaly\n\nImmagine di anteprima: il pezzo viene realizzato su ordinazione.",
+      "image": "media/0481ecd0-1796858423.jpg",
+      "svg": "media/0481ecd0-1796858423.svg",
+      "art": "media/0481ecd0-1796858423-incisione.png",
+      "status": "pending",
+      "created": "2026-12-09T23:20:23.702012",
+      "message_id": 17
     }
   },
   "history": [
@@ -55,6 +79,7 @@
     "Targhetta ad arco personalizzata in betulla",
     "Medaglietta in acciaio incisa con ramo botanico",
     "Sottobicchiere in ardesia natalizio personalizzato",
-    "Tagliere ad arco personalizzato in noce"
+    "Tagliere ad arco personalizzato in noce",
+    "Ciondolo esagonale in noce personalizzato"
   ]
 }
